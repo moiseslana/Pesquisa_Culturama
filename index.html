@@ -18,26 +18,114 @@
 
             <!--Dados Pessoais-->
             <label for="userName">Nome:</label>
-            <input type="text" name="userName" required placeholder="Digite seu nome..."><br><br>
+            <input type="text" id="userName" name="userName" required placeholder="Digite seu nome..."><br><br>
 
             <label for="userAge">Idade:</label>
-            <input type="number" name="userAge" min="12" max="100" required><br><br>
+            <input type="number" id="userAge" name="userAge" min="12" max="100" required><br><br>
 
             <label for="birthDate">Data de Nascimento:</label>
-            <input type="date" name="birthDate" placeholder="Selecione sua data de nascimento..."><br><br>
+            <input type="date" id="birthDate" name="birthDate" placeholder="Selecione sua data de nascimento..."><br><br>
 
             <label for="userEmail">Email:</label>
-            <input type="email" name="userEmail" required placeholder="Digite seu email..."><br><br>
+            <input type="email" id="userEmail" name="userEmail" required placeholder="Digite seu email..."><br><br>
 
             <label for="userPhone">Telefone:</label>
-            <input type="tel" name="userPhone" pattern="[0-9] {11}" placeholder="Digite seu telefone..."><br><br>
+            <input type="tel" id="userPhone" name="userPhone" pattern="[0-9] {11}" placeholder="Digite seu telefone..."><br><br>
 
             <label for="userPhoto">Foto:</label>
-            <input type="file" accept="image/*" name="userPhoto" required><br>
+            <input type="file" id="userPhoto" accept="image/*" name="userPhoto" required><br>
 
             </fieldset><br>
 
-            <button type="submit">Enviar</button>
+            <fieldset>
+                <legend>Perfil</legend>
+
+                <p>Gênero:</p>
+
+                <input type="radio" id="male" name="userGender" value="masculino">
+                <label for="male">Masculino</label><br>
+
+                <input type="radio" id="female" name="userGender" value="feminino">
+                <label for="female">Feminino</label><br>
+
+                <input type="radio" id="other" name="userGender" value="outro">
+                <label for="other">Prefiro não informar</label><br><br>
+
+                <label for="maritalStatus">Estado Civil:</label>
+                <select name="maritalStatus" id="maritalStatus">
+
+                    <option value="Casado">Casado</option>
+                    <option value="Solteiro">Solteiro</option>
+                    <option value="Divorciado">Divorciado</option>
+                    <option value="Viúvo">Viúvo</option>
+                </select><br><br>
+
+                <label for="userState">Estado:</label>
+                <select name="userState" id="userState">
+                    <option value="AC">Acre</option>
+                    <option value="AL">Alagoas</option>
+                    <option value="AP">Amapá</option>
+                    <option value="AM">Amazonas</option>
+                    <option value="BA">Bahia</option>
+                    <option value="CE">Ceará</option>
+                    <option value="DF">Distrito Federal</option>
+                    <option value="ES">Espírito Santo</option>
+                    <option value="GO">Goiás</option>
+                    <option value="MA">Maranhão</option>
+                    <option value="MT">Mato Grosso</option>
+                    <option value="MS">Mato Grosso do Sul</option>
+                    <option value="MG">Minas Gerais</option>
+                    <option value="PA">Pará</option>
+                    <option value="PB">Paraíba</option>
+                    <option value="PR">Paraná</option>
+                    <option value="PE">Pernambuco</option>
+                    <option value="PI">Piauí</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                    <option value="RN">Rio Grande do Norte</option>
+                    <option value="RS">Rio Grande do Sul</option>
+                    <option value="RO">Rondônia</option>
+                    <option value="RR">Roraima</option>
+                    <option value="SC">Santa Catarina</option>
+                    <option value="SP">São Paulo</option>
+                    <option value="SE">Sergipe</option>
+                    <option value="TO">Tocantins</option>
+                </select>
+
+            </fieldset><br>
+
+            <fieldset>
+
+                <legend>Hábitos</legend>
+
+                <p>Redes Sociais:</p>
+                <input type="checkbox" id="instagram" name="social" value="Instagram">
+                <label for="instagram">Instagram</label><br>
+
+                <input type="checkbox" id="facebook" name="social" value="Facebook">
+                <label for="facebook">Facebook</label><br>
+
+                <input type="checkbox" id="twitter" name="social" value="Twitter">
+                <label for="twitter">Twitter</label><br>
+
+                <input type="checkbox" id="linkedin" name="social" value="Linkedin">
+                <label for="linkedin">Linkedin</label><br><br>
+                
+                <label for="musicStyle">Estilo Musical:</label>
+                <input list="styleTypes" id ="musicStyle" name="userMusicStyle" type="text" placeholder="Escolha seu estilo musical...">
+                <datalist id="styleTypes">
+                    <option value="rock">
+                    <option value="pop">
+                    <option value="jazz">
+                </datalist>
+                <br><br>
+                <label for="color">Cor Favorita:</label>
+                <input type="color" id="color" name="userFavoriteColor" id="favoriteColor" placeholder="Digite sua cor favorita..."><br><br>
+
+            </fieldset><br>
+
+        
+            <button type="submit">Enviar</button> 
+
 
 
         </form>
