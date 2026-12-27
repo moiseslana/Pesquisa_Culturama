@@ -52,7 +52,34 @@ legend {
     padding: 0 5px;
 }
 
+label {
+    display: inline-block;
+    margin-bottom: 5px;
+}
 
-/*{font-family: "Fjalla One", sans-serif;}
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+textarea {
+    min-height: 100px;
+}
+
+input[type="radio"], 
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+}
+
+input[type="color"] {
+   width: 40px;
+   padding: 0 5px;
+}
+
+
 
 
