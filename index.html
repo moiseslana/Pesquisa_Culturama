@@ -35,10 +35,10 @@
             <label for="phoneNumber">Telefone:</label>
             <input type="tel" id="phoneNumber" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="DDD + número sem espaços ou hífen" aria-describedby="phoneHelp">
             <small id="phoneHelp">Preencha com 11 dígitos no formato: DDD + número sem espaços ou hífens</small>
-            <br><br>
+            <br>
 
             <label for="userPhoto">Foto:</label>
-            <input type="file" id="userPhoto" accept="image/*" name="userPhoto" required aria-describedby="photoHelp"><br>
+            <input type="file" id="userPhoto" accept="image/*" name="userPhoto" required aria-describedby="imageHelp"><br>
             <small id="imageHelp">Selecione uma foto em formato de imagem (jpg, png, etc.)</small>
 
             </fieldset><br>
@@ -148,8 +148,9 @@
 
         
            
-            <button type="submit"><a href="sucesso.html" target="_blank">Enviar</a></button>
-            <button type="reset">Limpar</button>
+            <button aria-label="Enviar dados do formulário" type="submit"><a href="sucesso.html" target="_blank">Enviar</a></button>
+            
+            <button aria-label="Limpar dados do formulário" type="reset">Limpar</button>
 
 
 

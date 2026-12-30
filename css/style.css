@@ -66,7 +66,7 @@ input [type="file"] {
     display: block;
     font-size: 12px;
     color: #666666;
-    marghin-top: 35px;
+    margin-top: 5px;
 }
 
 #imageHelp {
