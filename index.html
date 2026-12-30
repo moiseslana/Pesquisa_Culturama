@@ -32,8 +32,10 @@
             <label for="userEmail">Email:</label>
             <input type="email" id="userEmail" name="userEmail" required placeholder="Digite seu email..."><br><br>
 
-            <label for="userPhone">Telefone:</label>
-            <input type="tel" id="userPhone" name="userPhone" pattern="[0-9]{11}" placeholder="Digite seu telefone..."><br><br>
+            <label for="phoneNumber">Telefone:</label>
+            <input type="tel" id="phoneNumber" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="DDD + número sem espaços ou hífen" aria-describedby="phoneHelp">
+            <small id="phoneHelp">Preencha com 11 dígitos no formato: DDD + número sem espaços ou hífens</small>
+            <br><br>
 
             <label for="userPhoto">Foto:</label>
             <input type="file" id="userPhoto" accept="image/*" name="userPhoto" required><br>
